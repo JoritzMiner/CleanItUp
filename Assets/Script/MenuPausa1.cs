@@ -10,9 +10,15 @@ public class MenuPausa1 : MonoBehaviour
     public static bool juegoPausado = false;
 
     public GameObject menuPausaUI;
+
+    private void Start()
+    {
+        Reanudar();
+    }
     // Update is called once per frame
     void Update()
     {
+
         if (Input.GetKeyUp(KeyCode.Escape))
         {
             if (juegoPausado)
