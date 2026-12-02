@@ -18170,10 +18170,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 512876f8d7f7c174290527326234594b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Coin
-  pointsTextMoneda: {fileID: 575359091}
   pointsMoneda: 0
-  Player: {fileID: 1164472563}
-  spawnFilaController: {fileID: 0}
+  gameManager: {fileID: 0}
 --- !u!1 &571743941
 GameObject:
   m_ObjectHideFlags: 0
@@ -37263,10 +37261,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 512876f8d7f7c174290527326234594b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Coin
-  pointsTextMoneda: {fileID: 575359091}
   pointsMoneda: 0
-  Player: {fileID: 1164472563}
-  spawnFilaController: {fileID: 0}
+  gameManager: {fileID: 0}
 --- !u!1 &1167805332
 GameObject:
   m_ObjectHideFlags: 0
