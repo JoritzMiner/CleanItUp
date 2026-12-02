@@ -5,9 +5,6 @@ TagManager:
   serializedVersion: 3
   tags:
   - Pared
-  - Gaviota
-  - TriggerMuro
-  - Monedas
   layers:
   - Default
   - TransparentFX

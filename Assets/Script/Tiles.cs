@@ -17,7 +17,7 @@ public class Tiles : MonoBehaviour
 
     protected virtual void Update()
     {
-        if(camara.transform.position.x > this.transform.position.x)
+        if (camara.transform.position.x > this.transform.position.x)
         {
             //Debug.LogError("016 Me voy " + this.gameObject.name);
             spawnFilaController.RemoveObject(gameObject);
