@@ -6,6 +6,9 @@ TagManager:
   tags:
   - Pared
   - Gondola
+  - TriggerMuro
+  - Monedas
+  - Water
   layers:
   - Default
   - TransparentFX

@@ -17,6 +17,8 @@ public class PlayerGondola : MonoBehaviour
     private bool pendingSnap;
     private bool snapping;
 
+    private bool inGondola=false;
+
     private void Start()
     {
         lastPos = transform.position;
@@ -24,7 +26,10 @@ public class PlayerGondola : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (!other.CompareTag(gondolaTag)) return;
+        if (!other.CompareTag(gondolaTag))
+        {
+            inGondola = true; return;
+        }
 
         gondola = other.transform;
         gondolaLastPos = gondola.position;
@@ -35,9 +40,15 @@ public class PlayerGondola : MonoBehaviour
     {
         if (gondola != null && other.transform == gondola)
         {
+            inGondola = false;
             gondola = null;
             pendingSnap = true;
         }
+    }
+
+    public bool CheckInGondola()
+    {
+        return inGondola;
     }
 
     

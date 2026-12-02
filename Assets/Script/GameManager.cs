@@ -48,6 +48,10 @@ public class GameManager : MonoBehaviour
     public int puntuacion = 0;
     public float distanciaMasAlejada = -5;
 
+    [Header("Monedas")]
+    public TMP_Text pointsTextMoneda;
+    public float pointsMoneda = 0;
+
 
     private void Awake()
     {
@@ -124,6 +128,17 @@ public class GameManager : MonoBehaviour
         pointsText.text = "Puntuacion: " + puntuacion;
     }
 
+    public void sumarMonedas()
+    {
+        pointsMoneda++;
+        ActualizarMonedas(pointsMoneda);
+    }
+
+    public void ActualizarMonedas(float coins)
+    {
+        pointsTextMoneda.text = "Dinero: " + coins.ToString();
+    }
+
     public void ReiniciarEscena()
     {
         Time.timeScale = 1f;
@@ -131,7 +146,7 @@ public class GameManager : MonoBehaviour
         puntuacion = 0;
         gameState = GameState.Playing;
         Player.GetComponent<Controller>().EstadoListo();
-
+        ActualizarMonedas(0f);
         gameOverPanel.SetActive(false);
         SceneManager.LoadScene(1);
     }
@@ -177,7 +192,16 @@ public class GameManager : MonoBehaviour
         }
     }
 
-
+    public void CheckIfWater()
+    {
+        if (!Player.GetComponent<PlayerGondola>().CheckInGondola())
+        {
+            if (GameManager.Instance != null)
+            {
+                GameManager.Instance.GameOver();
+            }
+        }
+    }
 
     public void GameOver()
     {
@@ -226,7 +250,7 @@ public class GameManager : MonoBehaviour
                 SacarAgua += 1;
             }
             tile = 0;
-        }else if(probabilidad >= 61 && probabilidad < 90)
+        }else if(probabilidad >= 61 && probabilidad < 80)
         {
             //Tile Carretera
 
