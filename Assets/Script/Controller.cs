@@ -113,7 +113,6 @@ public class Controller : MonoBehaviour
 
             while (elapsedTime < 0.5)
             {
-                Debug.LogError(elapsedTime);
                 transform.localScale = Vector3.Lerp(
                     idleScale,
                     GoToScale,

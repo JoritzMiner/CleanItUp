@@ -497,8 +497,8 @@ Transform:
   m_GameObject: {fileID: 127571655}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -1.35}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: 0.325, z: -1.35}
+  m_LocalScale: {x: 1, y: 0.17573, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1287915073}
@@ -978,8 +978,8 @@ Transform:
   m_GameObject: {fileID: 466247524}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.5, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -1.5, y: 0.325, z: 0}
+  m_LocalScale: {x: 1, y: 0.17573, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1287915073}
@@ -1167,8 +1167,8 @@ Transform:
   m_GameObject: {fileID: 637260808}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 1.35}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 0, y: 0.325, z: 1.35}
+  m_LocalScale: {x: 1, y: 0.17573, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1287915073}
@@ -1543,6 +1543,8 @@ MonoBehaviour:
   pointsText: {fileID: 2057889045}
   puntuacion: 0
   distanciaMasAlejada: 0
+  pointsTextMoneda: {fileID: 75500216}
+  pointsMoneda: 0
 --- !u!4 &902654617
 Transform:
   m_ObjectHideFlags: 0
@@ -1783,6 +1785,7 @@ GameObject:
   - component: {fileID: 1287915069}
   - component: {fileID: 1287915068}
   - component: {fileID: 1287915067}
+  - component: {fileID: 1287915074}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -1916,6 +1919,22 @@ Transform:
   - {fileID: 348335561}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1287915074
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1287915066}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6d3173d151fad8a439117e6a11391ab7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerGondola
+  gondolaTag: Gondola
+  gridX: 1
+  gridZ: 1
+  snapDuration: 0.15
 --- !u!1 &1387247573
 GameObject:
   m_ObjectHideFlags: 0
@@ -2407,7 +2426,6 @@ GameObject:
   - component: {fileID: 1908815030}
   - component: {fileID: 1908815029}
   - component: {fileID: 1908815028}
-  - component: {fileID: 1908815027}
   m_Layer: 5
   m_Name: PuntuacionMoneda
   m_TagString: Untagged
@@ -2415,22 +2433,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1908815027
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1908815026}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 512876f8d7f7c174290527326234594b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Coin
-  pointsTextMoneda: {fileID: 75500216}
-  pointsMoneda: 0
-  Player: {fileID: 0}
-  spawnFilaController: {fileID: 0}
 --- !u!114 &1908815028
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2640,7 +2642,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CrossyCamera
   player: {fileID: 0}
   offset: {x: 0, y: 0, z: 0}
-  scrollSpeed: 2
+  scrollSpeed: 1.5
 --- !u!114 &1978776815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2791,8 +2793,8 @@ Transform:
   m_GameObject: {fileID: 2010349553}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.5, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 1.5, y: 0.325, z: 0}
+  m_LocalScale: {x: 1, y: 0.17573, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1287915073}

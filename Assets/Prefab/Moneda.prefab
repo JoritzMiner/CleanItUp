@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 4399876006482239237}
   - component: {fileID: 2805785997260949951}
   - component: {fileID: 1575221120042052592}
+  - component: {fileID: 8410923272350411956}
   m_Layer: 0
   m_Name: Moneda
   m_TagString: Monedas
@@ -154,3 +155,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PrefabIdentifier
   prefab: {fileID: 0}
+--- !u!114 &8410923272350411956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4906683787633605332}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 512876f8d7f7c174290527326234594b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Coin
+  pointsTextMoneda: {fileID: 0}
+  pointsMoneda: 0
+  Player: {fileID: 0}

@@ -15,6 +15,10 @@ public class Gondola : MonoBehaviour
     {
         target = pointB.position;
     }
+    public void VelocidadInicial(float s)
+    {
+        speed = s;
+    }
 
     void Update()
     {
