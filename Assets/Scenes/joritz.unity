@@ -2451,7 +2451,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerGondola
   gondolaTag: Gondola
-  gridX: 1
+  gridX: 1.5
   gridZ: 1
   snapDuration: 0.15
 --- !u!1 &1387247573
