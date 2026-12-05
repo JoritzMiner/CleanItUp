@@ -11,10 +11,10 @@ public class MenuPausa1 : MonoBehaviour
 
     public GameObject menuPausaUI;
 
-    private void Start()
-    {
-        Reanudar();
-    }
+    //private void Start()
+    //{
+    //    Reanudar();
+    //}
     // Update is called once per frame
     void Update()
     {

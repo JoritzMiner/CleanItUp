@@ -18171,7 +18171,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Coin
   pointsMoneda: 0
-  gameManager: {fileID: 0}
+  gameManager: {fileID: 1164472563}
 --- !u!1 &571743941
 GameObject:
   m_ObjectHideFlags: 0
