@@ -40,6 +40,10 @@ public class Gondola : MonoBehaviour
         if (zonaContacto == null)
             zonaContacto = GetComponent<Collider>();
     }
+    public void VelocidadInicial(float s)
+    {
+        speed = s;
+    }
 
     void FixedUpdate()
     {

@@ -4,9 +4,8 @@ using UnityEngine;
 public class Coin : MonoBehaviour
 {
     //public GameObject Player;
-    public TMP_Text pointsTextMoneda;
     public float pointsMoneda = 0;
-    public GameObject Player;
+    public GameObject gameManager;
     //public float newPointsMoneda = 0;
 
     [SerializeField]
@@ -14,8 +13,12 @@ public class Coin : MonoBehaviour
 
     private void Start()
     {
+<<<<<<< HEAD
         Player = FindFirstObjectByType<Controller>().gameObject;
         pointsTextMoneda.text = "Dinero: " + pointsMoneda.ToString();
+=======
+        gameManager = FindFirstObjectByType<GameManager>().gameObject;
+>>>>>>> RubenMenu
 
     }
 
@@ -33,9 +36,14 @@ public class Coin : MonoBehaviour
         if (other.gameObject.CompareTag("Player"))
         {
             Debug.Log("¡Moneda recogida!");
+<<<<<<< HEAD
             
             pointsMoneda++;
             pointsTextMoneda.text = "Dinero: " + pointsMoneda.ToString();
+=======
+            this.gameObject.SetActive(false);
+            gameManager.GetComponent<GameManager>().sumarMonedas();
+>>>>>>> RubenMenu
         }
     }
 

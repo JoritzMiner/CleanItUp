@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 5918030342224860445}
   m_Layer: 0
   m_Name: Cube
-  m_TagString: Untagged
+  m_TagString: Water
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -110,8 +110,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1.0814693, z: 1}
+  m_Center: {x: 0, y: 0.040734798, z: 0}
 --- !u!1 &2832550417654013407
 GameObject:
   m_ObjectHideFlags: 0
@@ -126,7 +126,7 @@ GameObject:
   - component: {fileID: 8149773481875631610}
   m_Layer: 0
   m_Name: Cube (8)
-  m_TagString: Untagged
+  m_TagString: Water
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -222,8 +222,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1.0760593, z: 1}
+  m_Center: {x: 0, y: 0.03802964, z: 0}
 --- !u!1 &3653504520193066972
 GameObject:
   m_ObjectHideFlags: 0
@@ -238,7 +238,7 @@ GameObject:
   - component: {fileID: 8493508202269318584}
   m_Layer: 0
   m_Name: Cube (4)
-  m_TagString: Untagged
+  m_TagString: Water
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -334,8 +334,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1.0769243, z: 1}
+  m_Center: {x: 0, y: 0.038462162, z: 0}
 --- !u!1 &4741923429850065856
 GameObject:
   m_ObjectHideFlags: 0
@@ -350,7 +350,7 @@ GameObject:
   - component: {fileID: 2883823913507207715}
   m_Layer: 0
   m_Name: Cube (1)
-  m_TagString: Untagged
+  m_TagString: Water
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -446,8 +446,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1.0794804, z: 1}
+  m_Center: {x: 0, y: 0.039740324, z: 0}
 --- !u!1 &5682483878410029688
 GameObject:
   m_ObjectHideFlags: 0
@@ -462,7 +462,7 @@ GameObject:
   - component: {fileID: 4449240665322856814}
   m_Layer: 0
   m_Name: Cube (2)
-  m_TagString: Untagged
+  m_TagString: Water
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -558,8 +558,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1.0787665, z: 1}
+  m_Center: {x: 0, y: 0.039383247, z: 0}
 --- !u!1 &7645450886166069196
 GameObject:
   m_ObjectHideFlags: 0
@@ -574,7 +574,7 @@ GameObject:
   - component: {fileID: 3845083200793631195}
   m_Layer: 0
   m_Name: Cube (3)
-  m_TagString: Untagged
+  m_TagString: Water
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -670,8 +670,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1.0770603, z: 1}
+  m_Center: {x: 0, y: 0.038530245, z: 0}
 --- !u!1 &7748689227349591656
 GameObject:
   m_ObjectHideFlags: 0
@@ -682,10 +682,10 @@ GameObject:
   m_Component:
   - component: {fileID: 9008020027455370665}
   - component: {fileID: -5054209960843424847}
-  - component: {fileID: -7986980550830523874}
+  - component: {fileID: -128723031641869197}
   m_Layer: 0
   m_Name: CaminoAgua
-  m_TagString: Untagged
+  m_TagString: Water
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -725,7 +725,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PrefabIdentifier
   prefab: {fileID: 0}
---- !u!114 &-7986980550830523874
+--- !u!114 &-128723031641869197
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -734,9 +734,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 7748689227349591656}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8ea7e6e915f54e848affebd513289b1b, type: 3}
+  m_Script: {fileID: 11500000, guid: 0323243a9dc3f20449cbef858f40bebd, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Road
+  m_EditorClassIdentifier: Assembly-CSharp::WaterTile
+  spawnFilaController: {fileID: 0}
+  camara: {fileID: 0}
+  gondola: {fileID: 1612116492475317118, guid: 5bd321653293dc040842b7855651e09f, type: 3}
+  valorAleatorio: 0
+  player: {fileID: 0}
 --- !u!1 &7962328458689342418
 GameObject:
   m_ObjectHideFlags: 0
@@ -751,7 +756,7 @@ GameObject:
   - component: {fileID: 8283180767484173299}
   m_Layer: 0
   m_Name: Cube (7)
-  m_TagString: Untagged
+  m_TagString: Water
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -847,5 +852,5 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 1, y: 1.0778967, z: 1}
+  m_Center: {x: 0, y: 0.03894846, z: 0}

@@ -12,6 +12,12 @@ public class Collision : MonoBehaviour
         {
             ComprobarColision(false);
         }
+
+        if (other.gameObject.tag.Equals("Water"))
+        {
+            GameManager.Instance.CheckIfWater();
+
+        }
     }
     private void OnTriggerStay(Collider other)
     {
