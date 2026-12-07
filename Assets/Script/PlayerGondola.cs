@@ -6,7 +6,7 @@ public class PlayerGondola : MonoBehaviour
     public string gondolaTag = "Gondola";
 
     [Header("Rejilla de reajuste")]
-    public float gridX = 1f;   
+    public float gridX = 1.5f;   
     public float gridZ = 1f;
     public float snapDuration = 0.15f;
 
@@ -17,7 +17,8 @@ public class PlayerGondola : MonoBehaviour
     private bool pendingSnap;
     private bool snapping;
 
-    private bool inGondola=false;
+    
+    public bool EnGondola => gondola != null;
 
     private void Start()
     {
@@ -26,10 +27,7 @@ public class PlayerGondola : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (!other.CompareTag(gondolaTag))
-        {
-            inGondola = true; return;
-        }
+        if (!other.CompareTag(gondolaTag)) return;
 
         gondola = other.transform;
         gondolaLastPos = gondola.position;
@@ -40,15 +38,9 @@ public class PlayerGondola : MonoBehaviour
     {
         if (gondola != null && other.transform == gondola)
         {
-            inGondola = false;
             gondola = null;
             pendingSnap = true;
         }
-    }
-
-    public bool CheckInGondola()
-    {
-        return inGondola;
     }
 
     

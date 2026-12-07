@@ -3,7 +3,7 @@ using UnityEngine;
 public class WaterDetection : MonoBehaviour
 {
     [Header("Detección")]
-    public float alturaOrigen = 0.5f;     
+    public float alturaOrigen = 0.5f;    
     public float distancia = 2f;          
     public LayerMask capas = ~0;          
 
@@ -27,6 +27,7 @@ public class WaterDetection : MonoBehaviour
         if (enPeligro)
         {
             
+        }
     }
 
     private bool HayAguaDebajo()
