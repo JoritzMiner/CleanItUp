@@ -55,6 +55,7 @@ public class MenuPausa1 : MonoBehaviour
 
     public void Opciones()
     {
-
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Opciones");
     }
 }
