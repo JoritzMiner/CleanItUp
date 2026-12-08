@@ -65,10 +65,23 @@ public class AudioManager : MonoBehaviour
         MusicaFondo.clip = Menu_principal;
         MusicaFondo.Play();
     }
+    public void StopMenuMusic()
+    {
+        MusicaFondo.Stop();
+    }
     public void PlayNivelMusic()
     {
         MusicaFondo.clip = Nivel_pricipal;
         MusicaFondo.Play();
+    }
+    public void StopNivelMusic()
+    {
+        MusicaFondo.Stop();
+    }
+
+    public void StopSonidosPuntuales()
+    {
+        SonidosPuntuales.Stop();
     }
 
     public void GaviotaSpawn()

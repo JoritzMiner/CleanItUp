@@ -28,6 +28,7 @@ public class ControllerMenu : MonoBehaviour
     public void PlayGame()
     {
         audioManager.BotonInicio();
+        audioManager.StopMenuMusic();
         audioManager.PlayNivelMusic();
         SceneManager.LoadScene(1);
         

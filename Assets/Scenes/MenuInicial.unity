@@ -2088,7 +2088,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   Boton_Inicio: {fileID: 8300000, guid: 745fe54d9d6a24b449cac7f9e739261e, type: 3}
   Demas_Botones: {fileID: 8300000, guid: d821ea9dc476f714587455860418dce0, type: 3}
-  Gaviota_Aparece: {fileID: 8300000, guid: aa5d956143eda454eac9ebfdfa0b639e, type: 3}
+  Gaviota_Aparece: {fileID: 8300000, guid: cde31f97643f84a4488301ff9337c916, type: 3}
   Gaviota_Ataca: {fileID: 8300000, guid: d059ffac3990d0a43b5caa015a79028d, type: 3}
   Mosca_Aparece: {fileID: 8300000, guid: ecd00803b15967640b93fac5716ff62f, type: 3}
   Mosca_Ataca: {fileID: 8300000, guid: ecd00803b15967640b93fac5716ff62f, type: 3}

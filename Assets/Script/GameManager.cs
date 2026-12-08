@@ -155,12 +155,16 @@ public class GameManager : MonoBehaviour
         Player.GetComponent<Controller>().EstadoListo();
         ActualizarMonedas(0f);
         gameOverPanel.SetActive(false);
+        audioManager.StopSonidosPuntuales();
         SceneManager.LoadScene(1);
     }
 
     public void IrAlMenu()
     {
         Time.timeScale = 1f;
+        audioManager.BotonDemas();
+        audioManager.StopNivelMusic();
+        audioManager.StopSonidosPuntuales();
         audioManager.PlayMenuMusic();
         SceneManager.LoadScene(0);
     }
@@ -214,6 +218,9 @@ public class GameManager : MonoBehaviour
     public void GameOver()
     {
         audioManager.DerrotaSonido();
+        audioManager.StopSonidosPuntuales();
+        Time.timeScale = 0f;
+
         if (gameOverActivo) return;
 
         gameOverActivo = true;
