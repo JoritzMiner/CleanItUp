@@ -9,6 +9,7 @@ public class Controller : MonoBehaviour
     public float MovementVertical = 1.5f;
 
     private GameManager gameManager;
+    private AudioManager audioManager;
     public enum GameState
     {
         Ready,
@@ -30,12 +31,12 @@ public class Controller : MonoBehaviour
         MAdelante = true;
         MAtras = true;
         MDerecha = true;
+        audioManager = GameObject.FindObjectOfType<AudioManager>();
 
         StartCoroutine(AnimacionIdle());
     }
     private void FixedUpdate()
     {
-
     }
 
 
@@ -101,6 +102,7 @@ public class Controller : MonoBehaviour
     }
     private IEnumerator AnimacionIdle()
     {
+
         float elapsedTime = 0f;
         float tiempo = 0f;
 
@@ -148,6 +150,8 @@ public class Controller : MonoBehaviour
 
     private IEnumerator MovimientoSmooth(float moverX, float moverZ)
     {
+        audioManager.SaltarSonido();
+
         if (enMovimiento)
             yield break;
 

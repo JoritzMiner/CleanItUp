@@ -10,19 +10,28 @@ public class Volumen : MonoBehaviour
     public float sliderValue;
     public Image imagenMute;
 
+    private AudioManager audioManager;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         slider.value = PlayerPrefs.GetFloat("volumenAudio", 0.5f);
-        AudioListener.volume = sliderValue;
+
         RevisarSiEstoyMute();
+    }
+    
+    void FixedUpdate()
+    {
+        audioManager = GameObject.FindObjectOfType<AudioManager>();
+        audioManager.SetVolumen(sliderValue);
     }
 
     public void changeSlider(float valor)
     {
         sliderValue = valor;
         PlayerPrefs.SetFloat("volumenAudio", sliderValue);
-        AudioListener.volume = sliderValue;
+        audioManager.SetVolumen(sliderValue);
+
         RevisarSiEstoyMute();
 
     }

@@ -10,18 +10,21 @@ public class Brillo : MonoBehaviour
     public Slider slider;
     public float sliderValue;
     public Image brilloPanel;
+
+    private BrilloManager brilloManager;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        slider.value = PlayerPrefs.GetFloat("brillo", 0.5f);
 
-        brilloPanel.color = new Color(brilloPanel.color.r, brilloPanel.color.g, brilloPanel.color.b, sliderValue);
+        brilloManager = BrilloManager.instance;
+        brilloManager.SetBrillo(1);
+
     }
 
     public void changeSlider(float valor)
     {
         sliderValue = valor;
-        PlayerPrefs.SetFloat("brillo", sliderValue);
-        brilloPanel.color = new Color(brilloPanel.color.r, brilloPanel.color.g, brilloPanel.color.b, sliderValue);
+        brilloManager.SetBrillo(sliderValue);
     }
 }

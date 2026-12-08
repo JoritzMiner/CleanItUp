@@ -9,21 +9,29 @@ public class Destruir : MonoBehaviour
     private Vector3 posicionInicial;
     [SerializeField]
     private GameObject Player = null;
+    private bool gaviota = false;
+
+    public AudioManager audioManager;
+
 
     private float moveSpeed; // Velocidad a la que se mueve el objeto
 
     // Update is called once per frame
     private void Start()
     {
+        audioManager = GameObject.FindObjectOfType<AudioManager>();
+
         gaviota_Transform = this.transform;
         if(this.name == "CapsuleMosca(Clone)")
         {
             moveSpeed = Random.Range(3, scrollSpeed);
+            gaviota = false;
 
         }
         else if (this.name == "CapsuleGaviota(Clone)")
         {
             moveSpeed = Random.Range(5, scrollSpeed);
+            gaviota = true;
 
         }
         Player = GameObject.FindGameObjectWithTag("Player");
@@ -52,6 +60,16 @@ public class Destruir : MonoBehaviour
     }
     public void ResetPOs()
     {
+        if(gaviota)
+        {
+            audioManager.GaviotaSpawn();
+            audioManager.GaviotaAttack();
+        }
+        else
+        {
+            audioManager.MoscaSpawn();
+            audioManager.MoscaAttack();
+        }
         this.transform.position = new Vector3(gaviota_Transform.position.x, gaviota_Transform.position.y, gaviota_Transform.position.z - 16);
     }
 
@@ -61,6 +79,7 @@ public class Destruir : MonoBehaviour
         {
             if (GameManager.Instance != null)
             {
+
                 GameManager.Instance.GameOver();
             }
         }

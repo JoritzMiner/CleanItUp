@@ -53,6 +53,13 @@ public class AudioManager : MonoBehaviour
             Destroy(gameObject);
         }   
     }
+
+    public void SetVolumen(float volumen)
+    {
+        MusicaFondo.volume = volumen;
+        SonidosPuntuales.volume = volumen;
+    }
+
     public void PlayMenuMusic()
     {
         MusicaFondo.clip = Menu_principal;
@@ -110,4 +117,13 @@ public class AudioManager : MonoBehaviour
         SonidosPuntuales.PlayOneShot(Demas_Botones);
     }
 
+    public void SaltarSonido()
+    {
+        SonidosPuntuales.PlayOneShot(Saltar);
+    }
+
+    public void MonedaSonido()
+    {
+        SonidosPuntuales.PlayOneShot(Moneda);
+    }
 }

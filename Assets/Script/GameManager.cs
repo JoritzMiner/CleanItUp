@@ -20,6 +20,7 @@ public class GameManager : MonoBehaviour
     [Header("Camara")]
     public GameObject camara;
     public GameObject Player;
+    public AudioManager audioManager;
 
     private float UltimaPos = 0;
     private int tileDeAgua = 0;
@@ -56,7 +57,8 @@ public class GameManager : MonoBehaviour
     private void Awake()
     {
         CreateInstane();//para Game Over
-        
+
+        audioManager = GameObject.FindObjectOfType<AudioManager>();
 
         spawnFilaController = FindFirstObjectByType<SpawnFilaController>();
         gameState = GameState.Playing;
@@ -90,6 +92,7 @@ public class GameManager : MonoBehaviour
 
     private void PanelMuerte()
     {
+
         if (gameOverPanel != null)
         {
             gameOverPanel.SetActive(false);
@@ -101,7 +104,9 @@ public class GameManager : MonoBehaviour
         }
         if (menuButton != null)
         {
+            audioManager.PlayMenuMusic();
             menuButton.onClick.AddListener(() => IrAlMenu());
+
         }
     }
 
@@ -131,6 +136,8 @@ public class GameManager : MonoBehaviour
     public void sumarMonedas()
     {
         pointsMoneda++;
+        audioManager.MonedaSonido();
+
         ActualizarMonedas(pointsMoneda);
     }
 
@@ -154,6 +161,7 @@ public class GameManager : MonoBehaviour
     public void IrAlMenu()
     {
         Time.timeScale = 1f;
+        audioManager.PlayMenuMusic();
         SceneManager.LoadScene(0);
     }
 
@@ -205,6 +213,7 @@ public class GameManager : MonoBehaviour
 
     public void GameOver()
     {
+        audioManager.DerrotaSonido();
         if (gameOverActivo) return;
 
         gameOverActivo = true;
