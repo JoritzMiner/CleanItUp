@@ -21,5 +21,16 @@ public class ControllerMenu : MonoBehaviour
 
     }
 
+    public void Creditos()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Creditos");
+    }
+
+    public void Opciones()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Opciones");
+    }
 
 }
